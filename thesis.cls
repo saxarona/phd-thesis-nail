@@ -56,7 +56,16 @@
 \setstocksize{250mm}{176mm}
 \settrimmedsize{250mm}{176mm}{*}
 \settrims{0mm}{0mm}
-\setlrmarginsandblock{23mm}{28.7mm}{*}
+% LR Margins and Block syntax: {S}{E}{R} where
+% S = Spine margin
+% E = Edge margin
+% R = Ratio
+\setlrmarginsandblock{24mm}{28.7mm}{*}
+
+% UL Margins and Block syntax: {U}{L}{R} where
+% U = Upper margin
+% L = Lower margin
+% R = Ratio
 \setulmarginsandblock{25mm}{25mm}{*}
 \checkandfixthelayout
 

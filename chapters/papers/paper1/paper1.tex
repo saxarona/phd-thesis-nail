@@ -1,8 +1,10 @@
+\newrefsegment % Start a new bibliography segment
 \chapter{Paper A - Paper Titles: A Review of Popular Headlines}
 
-\noindent \textbf{Authors}
+\vspace*{0.7cm}
 
-\vspace*{0.3cm}
+\noindent \textbf{Authors}
+\vspace*{0.2cm}
 
 \noindent Author Name and Another Author Name.
 
@@ -55,7 +57,7 @@
 %-------------------------------------------------------------------------
 \section{Introduction}
 
-As said in ~\citePaperone{eitz2012sketch}, this is great!
+As said in ~\cite{eitz2012sketch}, this is great!
 
 \section{Related Work}
 
@@ -68,6 +70,5 @@ As said in ~\citePaperone{eitz2012sketch}, this is great!
 \section{Conclusion and Future Work}
 
 \FloatBarrier
-% Use the following to cite the bibfile for this paper
-\bibliographyPaperone{paperone}
-\bibliographystylePaperone{plain}
+% Use the following to cite the bibfile for this paper only!
+\printbibliography[segment=\therefsegment,heading=subbibliography]

@@ -27,20 +27,22 @@ In general, this ends up being a bit more extensive but producing—in my opinio
 ### Key differences with other templates
 
 - Uses an updated (2025) version of NTNU's logo
-- The font is slightly larger
+- This template uses the Latin Modern font (provided by the `lmodern` [package](https://tug.org/FontCatalogue/latinmodernroman/))
+- The font is slightly larger (11pt instead of 10pt)
 - The margins are wider than Bjørn Magnus's, but narrower than Bart's (after Bart's suggestion!)
-    - Bart's: `\setlrmarginsandblock{20mm}{28.7mm}{*}`
-    - Our setting: `\setlrmarginsandblock{23mm}{28.7mm}{*}`
-    - Bjørn Magnus's: `\setlrmarginsandblock{25mm}{28.7mm}{*}`
+  - Bart's: `\setlrmarginsandblock{20mm}{28.7mm}{*}`
+  - Our setting: `\setlrmarginsandblock{24mm}{28.7mm}{*}`
+  - Bjørn Magnus's: `\setlrmarginsandblock{25mm}{28.7mm}{*}`
 - Titles are typeset in sans serif
 - As opposed to Bart's, this template includes thumbs for each publication (like Bjørn Magnus's)
 - Thumbs are thinner (0.5cm down from 1cm)
 - Thumbs use Roman numerals
 - Similar to Bart's and Bjørn Magnus's templates, papers are included in `.tex` format. You typeset them in a B5 paper, as opposed to _embbeding_ the PDFs directly (as in CoPCSE's).
 - As opposed to Bjørn Magnus's template, you are in charge of adapting the content and layout of the papers (instead of copy/pasting your old `.tex` files and switching between compilation modes)
-- Use multiple `.bib` files
+- Uses multiple `.bib` files
 
 ### Updated packages
 
 - Replaced the ancient `algorithm2e` for the newer (and easier to use) `algpseudocodex` package
 - `mathptm` is deprecated, and we use `newtx` instead
+- I switched from `multibib` (which was a mess) to BibLaTeX which is way more flexible and modern
